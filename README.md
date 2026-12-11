@@ -1,21 +1,19 @@
 <div align="center">
 
-# Ali Zafar
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ali%20Zafar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Offensive%20Security%20%C2%B7%20AI%20Systems%20Engineering&descAlignY=60&descSize=17" width="100%" alt="Ali Zafar"/>
 
-**Offensive Security · AI Systems Engineering**
+<a href="https://github.com/alizafarbati">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Penetration+Tester+%7C+Red+Team+%7C+AppSec;LLM+Agents+%7C+MCP+Tooling+%7C+Automation;Python+%7C+Rust+%7C+TypeScript+%7C+C;Bug+Bounty+%7C+Coordinated+Disclosure" alt="Typing SVG" />
+</a>
 
 I break applications the way an adversary would — then build the automation that keeps the boring parts from eating the interesting ones.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-alizafarbati.github.io-0a0a0a?style=flat-square&logo=githubpages&logoColor=00ff88)](https://alizafarbati.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alizafarsecurity-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alizafarsecurity)
 [![Email](https://img.shields.io/badge/Email-alizafarbatiwork%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alizafarbatiwork@gmail.com)
+[![Profile views](https://komarev.com/ghpvc/?username=alizafarbati&style=flat-square&color=0ea5e9)](https://github.com/alizafarbati)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<img src="https://skillicons.dev/icons?i=py,rust,ts,js,c,bash,powershell,linux,docker,kubernetes,git,github,fastapi,nodejs,nextjs,react&perline=8" alt="Tech stack" />
 
 </div>
 
@@ -104,6 +102,23 @@ Real repositories, not slideware. Each one exists because something annoyed me e
 - Completing a **BS in Information Security**, The Islamia University of Bahawalpur (2024–2028)
 - Bug bounty and coordinated disclosure work — LayerZero, USDT0, Samsung ISVP, plus Bugcrowd selections and ZDI 0-day research
 - Building the agent security tooling above; most of it starts as a scratch script and only becomes a repo once it survives real use
+
+---
+
+## GitHub, in numbers
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alizafarbati&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alizafarbati&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=alizafarbati&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=alizafarbati&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=alizafarbati&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+
+</div>
 
 ---
 
