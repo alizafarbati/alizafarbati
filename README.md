@@ -109,14 +109,12 @@ Real repositories, not slideware. Each one exists because something annoyed me e
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alizafarbati&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alizafarbati&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alizafarbati&theme=tokyonight" alt="Profile summary" />
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alizafarbati&theme=tokyonight" alt="Repos per language" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alizafarbati&theme=tokyonight" alt="Most commit language" />
 
 <img src="https://streak-stats.demolab.com?user=alizafarbati&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=alizafarbati&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alizafarbati&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 
 </div>
 
