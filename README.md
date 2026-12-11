@@ -116,6 +116,12 @@ Real repositories, not slideware. Each one exists because something annoyed me e
 
 <img src="https://streak-stats.demolab.com?user=alizafarbati&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alizafarbati/alizafarbati/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alizafarbati/alizafarbati/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/alizafarbati/alizafarbati/output/github-snake.svg" />
+</picture>
+
 </div>
 
 ---
